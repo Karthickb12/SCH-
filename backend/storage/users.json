@@ -1,0 +1,32 @@
+[
+  {
+    "uid": "uIqUJdRj3VVAeHUKQyK80u7Rykt1",
+    "name": "Dr. Principal",
+    "email": "principal@college.edu",
+    "role": "principal"
+  },
+  {
+    "uid": "uC615t5US9VCxM1KX4qBQWPxfC62",
+    "name": "HOD CSE",
+    "email": "hod.cse@college.edu",
+    "role": "hod",
+    "department": "CSE"
+  },
+  {
+    "uid": "A55kBhVcGhOGUeNwHopQQrpQ9eN2",
+    "name": "Advisor CSE-A-2",
+    "email": "advisor.csea2@college.edu",
+    "role": "advisor",
+    "department": "CSE",
+    "className": "CSE-A-2"
+  },
+  {
+    "uid": "ynfg2MWURBTQqddwZslmvfs2bLN2",
+    "name": "Student Johny",
+    "email": "student.csea2@college.edu",
+    "role": "student",
+    "department": "CSE",
+    "className": "CSE-A-2",
+    "year": 2
+  }
+]
